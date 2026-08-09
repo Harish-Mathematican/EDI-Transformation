@@ -29,7 +29,7 @@ Each project demonstrates a critical competency required for the **EDI Transform
 ## 🏗️ Repository Structure
 
 ```
-edi-transformation-portfolio/
+EDI-Transformation/
 │
 ├── README.md                        ← You are here
 ├── requirements.txt                 ← Python dependencies
@@ -75,8 +75,8 @@ edi-transformation-portfolio/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/harishdhakal/edi-transformation-portfolio.git
-cd edi-transformation-portfolio
+git clone https://github.com/Harish-Mathematican/EDI-Transformation.git
+cd EDI-Transformation
 
 # 2. (Optional) Create a virtual environment
 python -m venv venv
@@ -117,9 +117,9 @@ Run any project directly in your browser without installing anything:
 
 | Project | Open in Colab |
 |---------|--------------|
-| Project 1 — EDI Payload Reconciliation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/harishdhakal/edi-transformation-portfolio/blob/main/project1/project1_edi_validation.ipynb) |
-| Project 2 — Exception Monitoring Dashboard | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/harishdhakal/edi-transformation-portfolio/blob/main/project2/project2_exception_monitoring.ipynb) |
-| Project 3 — B2B Partner Migration ETL | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/harishdhakal/edi-transformation-portfolio/blob/main/project3/project3_partner_migration.ipynb) |
+| Project 1 — EDI Payload Reconciliation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project1/project1_edi_validation.ipynb) |
+| Project 2 — Exception Monitoring Dashboard | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project2/project2_exception_monitoring.ipynb) |
+| Project 3 — B2B Partner Migration ETL | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project3/project3_partner_migration.ipynb) |
 
 ---
 
@@ -231,7 +231,7 @@ A Python ETL pipeline that applies strict validation rules, automatically quaran
 **Connect:**
 - 📧 harishdhakal63@gmail.com
 - 💼 [linkedin.com/in/harish-dhakal](https://www.linkedin.com/in/harish-dhakal)
-- 🐙 [github.com/harishdhakal](https://github.com/harishdhakal)
+- 🐙 [github.com/Harish-Mathematican](https://github.com/Harish-Mathematican)
 
 ---
 
