@@ -1,0 +1,4 @@
+# This file exists to track the data/ directory in git.
+# Runtime-generated files (*.db, *.html, *.json) are excluded via .gitignore.
+# legacy_partners.csv is included as sample input data.
+# Run generate_legacy_data.py in the parent directory to recreate it.

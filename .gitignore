@@ -1,0 +1,69 @@
+# ============================================================
+# EDI Transformation Portfolio — .gitignore
+# ============================================================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+.Python
+env/
+venv/
+ENV/
+.env
+.venv
+dist/
+build/
+eggs/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# ---- Jupyter Notebooks ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# ---- SQLite Databases (generated at runtime) ----
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Generated Output Files (runtime outputs) ----
+*_report.html
+*_dashboard.html
+critical_open_exceptions.csv
+migration_quarantine.json
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ---- IDE / Editor ----
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+
+# ---- PDF Outputs (personal resume) ----
+*.pdf
+
+# ---- Logs ----
+*.log
+
+# ---- Temporary & Test Files ----
+tmp/
+temp/
+scratch/

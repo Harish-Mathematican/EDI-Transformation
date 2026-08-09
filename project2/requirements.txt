@@ -1,0 +1,6 @@
+# Project 2 Dependencies
+# All libraries used are Python standard library — no external packages needed.
+# sqlite3, csv, json, datetime, random are all included in Python 3.8+
+
+# Optional: install if you want to run the notebook locally
+# jupyter
