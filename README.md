@@ -7,7 +7,7 @@
 [![Google Colab](https://img.shields.io/badge/Open%20In-Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 
 > **Author:** Harish Dhakal, MA, M.Sc. (Applied Mathematics — University of Western Ontario, London, ON)  
-> **Role Target:** EDI Transformation Project Specialist — Labatt Breweries of Canada (AB InBev)  
+> **Role:** EDI Transformation Project Specialist — Labatt Breweries of Canada (AB InBev)  
 > **Location:** London, Ontario, Canada
 
 ---
