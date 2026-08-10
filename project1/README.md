@@ -68,3 +68,10 @@ python edi_validator.py          # Step 2: Parse, reconcile, and generate HTML r
 ## 🔗 Back to Portfolio Root
 
 [← Return to EDI Transformation Portfolio](../README.md)
+
+
+---
+
+## 🛡️ Disclaimer
+
+> **Educational Disclaimer:** *This project is an independent portfolio case study built for educational and demonstration purposes. All datasets, transactions, customer names, and operational metrics are simulated to demonstrate data engineering, supply chain, and EDI analysis capabilities. This project is not affiliated with, sponsored by, or endorsed by Labatt Breweries of Canada, Anheuser-Busch InBev, LCBO, The Beer Store, Loblaws, or any other mentioned entity.*

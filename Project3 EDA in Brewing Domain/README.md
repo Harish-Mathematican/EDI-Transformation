@@ -185,3 +185,10 @@ Portfolio project demonstrating data analysis skills applied to the EDI and supp
 ---
 
 *Inspired by publicly available information about Labatt Brewing Company and the AB InBev supply chain. All data is simulated for educational purposes.*
+
+
+---
+
+## 🛡️ Disclaimer
+
+> **Educational Disclaimer:** *This project is an independent portfolio case study built for educational and demonstration purposes. All datasets, transactions, customer names, and operational metrics are simulated to demonstrate data engineering, supply chain, and EDI analysis capabilities. This project is not affiliated with, sponsored by, or endorsed by Labatt Breweries of Canada, Anheuser-Busch InBev, LCBO, The Beer Store, Loblaws, or any other mentioned entity.*
