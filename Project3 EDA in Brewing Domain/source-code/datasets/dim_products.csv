@@ -1,0 +1,21 @@
+product_id,sku,product_name,brand_family,style,abv,package_type,unit_size_ml,units_per_case,cost_per_case_cad,price_per_case_cad
+P001,BUD-355C,Budweiser,Budweiser,American Lager,5.0,Can,355,24,18.50,28.95
+P002,BDL-355C,Bud Light,Budweiser,Light Lager,4.0,Can,355,24,17.00,26.95
+P003,LBL-341B,Labatt Blue,Labatt,Canadian Pale Lager,5.0,Bottle,341,24,16.50,25.95
+P004,LBL-355C,Labatt Blue (Can),Labatt,Canadian Pale Lager,5.0,Can,355,24,16.00,25.50
+P005,LBLL-355C,Labatt Blue Light,Labatt,Light Lager,4.0,Can,355,24,15.50,24.95
+P006,STL-330B,Stella Artois,Stella Artois,Belgian Pilsner,5.2,Bottle,330,24,22.00,34.95
+P007,STL-330C,Stella Artois (Can),Stella Artois,Belgian Pilsner,5.2,Can,330,24,21.50,33.95
+P008,COR-330B,Corona Extra,Corona,Mexican Lager,4.6,Bottle,330,24,20.00,31.95
+P009,CORL-330B,Corona Light,Corona,Light Lager,3.7,Bottle,330,24,19.50,30.95
+P010,HGD-330B,Hoegaarden,Hoegaarden,Belgian Wheat,4.9,Bottle,330,24,24.00,38.95
+P011,BCK-330B,Becks,Becks,German Pilsner,5.0,Bottle,330,24,19.00,29.95
+P012,KOK-355C,Kokanee,Kokanee,BC Lager,5.0,Can,355,24,16.00,25.50
+P013,AKI-341B,Alexander Keiths IPA,Alexander Keiths,India Pale Ale,5.5,Bottle,341,24,19.50,30.95
+P014,GSI-355C,Goose Island IPA,Goose Island,Craft IPA,5.9,Can,355,24,25.00,39.95
+P015,MUL-355C,Michelob Ultra,Michelob,Light Lager,3.5,Can,355,24,17.50,27.95
+P016,LFF-330B,Leffe Blonde,Leffe,Belgian Ale,6.6,Bottle,330,24,26.00,42.95
+P017,LB50-341B,Labatt 50,Labatt,Golden Ale,5.0,Bottle,341,24,15.50,24.50
+P018,SHK-355C,Shock Top,Shock Top,Wheat Ale,5.2,Can,355,24,20.00,31.95
+P019,BDLL-355C,Bud Light Lime,Budweiser,Flavored Lager,4.0,Can,355,24,17.50,27.50
+P020,BOO-355C,Boomerang Non-Alcoholic,Boomerang,Non-Alcoholic,0.5,Can,355,24,15.00,24.00

@@ -1,0 +1,21 @@
+customer_id,company_name,trading_partner_id,edi_capable,edi_standard,account_tier,segment,province,city,annual_volume_target_cases
+C001,LCBO,TP-LCBO-001,Y,X12,Key Account,Off-Premise,Ontario,Toronto,250000
+C002,The Beer Store,TP-TBS-002,Y,X12,Key Account,Off-Premise,Ontario,Toronto,200000
+C003,SAQ,TP-SAQ-003,Y,EDIFACT,Key Account,Off-Premise,Quebec,Montreal,180000
+C004,BC Liquor Stores,TP-BCL-004,Y,X12,Key Account,Off-Premise,British Columbia,Victoria,120000
+C005,NSLC,TP-NSLC-005,Y,X12,National Account,Off-Premise,Nova Scotia,Halifax,45000
+C006,Costco Canada,TP-CSTC-006,Y,X12,National Account,Off-Premise,Ontario,Ottawa,90000
+C007,Sobeys Inc,TP-SBYE-007,Y,X12,National Account,Off-Premise,Ontario,Stellarton,80000
+C008,Loblaws Companies,TP-LBWL-008,Y,X12,National Account,Off-Premise,Ontario,Brampton,95000
+C009,Metro Inc,TP-MTRO-009,Y,EDIFACT,National Account,Off-Premise,Quebec,Montreal,70000
+C010,Walmart Canada,TP-WLMT-010,Y,X12,National Account,Off-Premise,Ontario,Mississauga,110000
+C011,Save-On-Foods,TP-SOF-011,N,N/A,Regional Account,Off-Premise,British Columbia,Surrey,40000
+C012,Hudsons Bay Co,TP-HBC-012,N,N/A,Regional Account,On-Premise,Ontario,Toronto,15000
+C013,Cineplex Entertainment,TP-CINP-013,Y,X12,Regional Account,On-Premise,Ontario,Mississauga,20000
+C014,Cara Operations,TP-CARA-014,Y,X12,National Account,On-Premise,Ontario,Vaughan,35000
+C015,Restaurant Brands Intl,TP-RBI-015,Y,X12,Key Account,On-Premise,Ontario,Toronto,60000
+C016,Premium Brands Holdings,TP-PBH-016,N,N/A,Regional Account,Distribution,British Columbia,Burnaby,25000
+C017,Empire Company,TP-EMPR-017,Y,X12,National Account,Off-Premise,Ontario,Stellarton,55000
+C018,Federated Co-operatives,TP-FCOL-018,N,N/A,Regional Account,Off-Premise,Saskatchewan,Saskatoon,30000
+C019,North West Company,TP-NWC-019,Y,X12,Regional Account,Off-Premise,Manitoba,Winnipeg,20000
+C020,Aramark Canada,TP-ARMK-020,Y,X12,National Account,On-Premise,Ontario,Toronto,45000
