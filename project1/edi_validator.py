@@ -226,7 +226,7 @@ class EDIValidatorEngine:
         return discrepancies
 
     def generate_html_report(self, discrepancies: List[ReconciliationDiscrepancy], output_path: str):
-        """Generates a professional HTML Audit Report for Labatt EDI Stakeholders."""
+        """Generates a professional HTML Audit Report for Cedar Bay EDI Stakeholders."""
         rows_html = ""
         for d in discrepancies:
             badge_color = "#dc3545" if d.severity == "HIGH" else "#ffc107" if d.severity == "MEDIUM" else "#17a2b8"
@@ -245,7 +245,7 @@ class EDIValidatorEngine:
         <!DOCTYPE html>
         <html>
         <head>
-            <title>Labatt Brewing EDI Reconciliation Audit Report</title>
+            <title>Cedar Bay Beverages EDI Reconciliation Audit Report</title>
             <style>
                 body {{ font-family: 'Segoe UI', Arial, sans-serif; background-color: #f8f9fa; color: #333; margin: 0; padding: 30px; }}
                 .header {{ background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }}
@@ -261,7 +261,7 @@ class EDIValidatorEngine:
         </head>
         <body>
             <div class="header">
-                <h1>Labatt Brewing Company — EDI Payload Reconciliation Audit</h1>
+                <h1>Cedar Bay Beverages — EDI Payload Reconciliation Audit</h1>
                 <p>Automated B2B Order-to-Cash (O2C) Validation & Exception Report</p>
             </div>
             <div class="card">

@@ -1,6 +1,6 @@
-# Labatt Brewing — Sales & EDI Operations EDA
+# Project 4: Sales & EDI Operations EDA
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/Project3%20EDA%20in%20Brewing%20Domain/source-code/labatt_brewing_eda.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project4/source-code/sales_and_edi_analysis.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2.x-150458?logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
@@ -14,13 +14,13 @@
 
 Click the badge below to open and run the complete EDA project instantly in **Google Colab** with interactive charts and automated dataset downloading:
 
-[<img src="https://colab.research.google.com/assets/colab-badge.svg" height="35" alt="Open In Colab">](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/Project3%20EDA%20in%20Brewing%20Domain/source-code/labatt_brewing_eda.ipynb)
+[<img src="https://colab.research.google.com/assets/colab-badge.svg" height="35" alt="Open In Colab">](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project4/source-code/sales_and_edi_analysis.ipynb)
 
 ---
 
 ## Project Overview
 
-This project performs an end-to-end **Exploratory Data Analysis (EDA)** on a simulated dataset modelled after **Labatt Brewing Company** — one of Canada's largest breweries (owned by AB InBev), producing iconic brands including Budweiser, Bud Light, Labatt Blue, Stella Artois, and Corona.
+This project explores a made-up dataset for **Cedar Bay Beverages**, an invented drinks company, using pandas and charts.
 
 The analysis covers three interconnected business domains:
 
@@ -34,7 +34,7 @@ The analysis covers three interconnected business domains:
 
 ## Why EDI? — Business Context
 
-**Electronic Data Interchange (EDI)** is the backbone of the Canadian beverage and consumer packaged goods (CPG) supply chain. Labatt exchanges thousands of digital business documents every year with retailers (LCBO, Beer Store, SAQ), grocery chains (Loblaws, Sobeys, Walmart Canada), and food service partners (Restaurant Brands, Aramark).
+**Electronic Data Interchange (EDI)** is the backbone of the Canadian beverage and consumer packaged goods (CPG) supply chain. A drinks company exchanges many digital documents with retailers (Northshop, Cork & Cask, Rive Sud Vins), grocery chains (Green Basket, Family Grocer, Value Mart), and food service partners (Quick Plate Group, Campus Dining).
 
 This project directly models four key EDI transaction sets:
 
@@ -58,7 +58,7 @@ dim_customers.csv     -- Trading partners: 20 Canadian retailers/distributors
 dim_date.csv          -- Calendar: fiscal week, season, holidays (2024)
 fact_orders.csv       -- 108 orders | EDI 850 / 855 fields
 fact_shipments.csv    -- 100 shipments | EDI 856 ASN fields
-fact_production.csv   -- 60 brew batches | two sites: London ON, Creston BC
+fact_production.csv   -- 60 brew batches | two sites: London ON, Kelowna BC
 fact_inventory.csv    -- 56 snapshots | EDI 846 fields | 4 warehouses
 ```
 
@@ -82,7 +82,7 @@ dim_date ─────────┘
 
 - **EDI Domain Knowledge**: Understanding of X12 850/855/856/846 transaction sets and their role in supply chain operations
 - **Data Cleaning**: Handling null values, rejected transactions, backordered records, and transmission failures
-- **Multi-Table Analysis**: Merging 6 relational datasets using pandas `merge()`
+- **Multi-Table Analysis**: Merging 7 related tables using pandas `merge()`
 - **KPI Engineering**: Computing EDI compliance rate, ASN on-time %, acknowledgment rate, production efficiency
 - **Data Visualization**: 17+ charts using matplotlib and seaborn across sales, EDI operations, and production domains
 - **Business Intelligence**: Converting raw data into actionable insights for commercial and supply chain teams
@@ -92,13 +92,13 @@ dim_date ─────────┘
 ## Project Structure
 
 ```
-Project3 EDA in Brewing Domain/
+project4/
 ├── README.md                          <-- Project overview & documentation
 ├── requirements.txt                   <-- Python dependencies
 ├── .gitignore                         <-- Git tracking exclusions
 ├── LICENSE                            <-- MIT License
 └── source-code/
-    ├── labatt_brewing_eda.ipynb       <-- Main Jupyter & Colab analysis notebook
+    ├── sales_and_edi_analysis.ipynb       <-- Main Jupyter & Colab analysis notebook
     └── datasets/
         ├── dim_products.csv
         ├── dim_customers.csv
@@ -114,13 +114,13 @@ Project3 EDA in Brewing Domain/
 ## How to Run
 
 ### Option 1: Google Colab (Zero Installation)
-Simply click the **[Open In Colab](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/Project3%20EDA%20in%20Brewing%20Domain/source-code/labatt_brewing_eda.ipynb)** link at the top of this page. The notebook will load directly in Google Colab and automatically download the dataset files!
+Simply click the **[Open In Colab](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project4/source-code/sales_and_edi_analysis.ipynb)** link at the top of this page. The notebook will load directly in Google Colab and automatically download the dataset files!
 
 ### Option 2: Local Jupyter Notebook
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/Harish-Mathematican/EDI-Transformation.git
-   cd "EDI-Transformation/Project3 EDA in Brewing Domain"
+   cd "EDI-Transformation/project4"
    ```
 
 2. **Install dependencies:**
@@ -131,7 +131,7 @@ Simply click the **[Open In Colab](https://colab.research.google.com/github/Hari
 3. **Launch Jupyter Notebook:**
    ```bash
    cd source-code
-   jupyter notebook labatt_brewing_eda.ipynb
+   jupyter notebook sales_and_edi_analysis.ipynb
    ```
 
 4. **Run all cells:**
@@ -144,7 +144,7 @@ Simply click the **[Open In Colab](https://colab.research.google.com/github/Hari
 | Section | Description |
 |---|---|
 | 1. Business Context | Company overview, EDI transaction set mapping, dataset schema |
-| 2. Data Import & Exploration | Load and inspect all 6 datasets |
+| 2. Data Import & Exploration | Load and inspect all 7 tables |
 | 3. Data Quality & Cleaning | Missing values, EDI failures, QA rejections, data validation |
 | 4. Data Transformation | Revenue, profit, EDI compliance %, lead times, efficiency |
 | 5. Sales & Revenue Insights | 8 visualizations across product, region, season, and payment |
@@ -156,11 +156,11 @@ Simply click the **[Open In Colab](https://colab.research.google.com/github/Hari
 
 ## Sample Insights
 
-- **Q3 (Summer)** drives the highest order volume — Budweiser and Bud Light peak in June–August
-- **EDI compliance rate** across all trading partners averages ~85%; non-EDI partners (Save-On-Foods, Hudson's Bay) create manual processing overhead
-- **Purolator** achieves the highest on-time ASN delivery rate; **Day & Ross** has the most late shipments
-- **London ON** brew site accounts for ~80% of total production volume; **Creston BC** handles Kokanee exclusively
-- **Critical stock alerts** identified for Goose Island IPA (June) and Leffe Blonde (November) — both premium craft products with longer lead times
+- July is the best month and Q4 is the best quarter
+- About 90% of fulfilled orders arrive by EDI; three customers still order by hand
+- Swift Parcel is on time most often (96%) and Trans-Lake least often (63%)
+- EDI orders did not ship faster than manual orders in this data
+- Harbour Hill IPA (June) and Abbey Lane Blonde (November) reached critical stock
 
 ---
 
@@ -176,19 +176,6 @@ Simply click the **[Open In Colab](https://colab.research.google.com/github/Hari
 
 ---
 
-## About the Author
+## About this project
 
-Portfolio project demonstrating data analysis skills applied to the EDI and supply chain domain in the Canadian beverage CPG industry.
-
-> Built to showcase readiness for **EDI Analyst / EDI Coordinator / Supply Chain Data Analyst** roles.
-
----
-
-*Inspired by publicly available information about Labatt Brewing Company and the AB InBev supply chain. All data is simulated for educational purposes.*
-
-
----
-
-## 🛡️ Disclaimer
-
-> **Educational Disclaimer:** *This project is an independent portfolio case study built for educational and demonstration purposes. All datasets, transactions, customer names, and operational metrics are simulated to demonstrate data engineering, supply chain, and EDI analysis capabilities. This project is not affiliated with, sponsored by, or endorsed by Labatt Breweries of Canada, Anheuser-Busch InBev, LCBO, The Beer Store, Loblaws, or any other mentioned entity.*
+A personal practice project. Cedar Bay Beverages, its customers, carriers, products and every number are invented.

@@ -43,14 +43,14 @@ def create_project2_data():
 
     # Populate partner SLAs
     cursor.executemany("INSERT INTO partner_slas VALUES (?, ?, ?, ?)", [
-        ('LCBO_BUYER', 'LCBO Retail & Wholesale', 60, 1.0),
-        ('BEER_STORE', 'The Beer Store (TBS)', 45, 0.5),
-        ('LOBLAWS_INC', 'Loblaws Companies Ltd', 90, 2.0),
-        ('METRO_ON', 'Metro Ontario Distribution', 120, 2.5),
+        ('NORTHSHOP_BUYER', 'Northshop Retail & Wholesale', 60, 1.0),
+        ('CORK_CASK', 'Cork & Cask', 45, 0.5),
+        ('GREEN_BASKET', 'Green Basket Ltd', 90, 2.0),
+        ('CITY_FOODS', 'City Foods Distribution', 120, 2.5),
     ])
 
     # Sample error log records
-    partners = ['LCBO_BUYER', 'BEER_STORE', 'LOBLAWS_INC', 'METRO_ON']
+    partners = ['NORTHSHOP_BUYER', 'CORK_CASK', 'GREEN_BASKET', 'CITY_FOODS']
     doc_types = ['850_PO', '856_ASN', '810_INVOICE', '852_INVENTORY']
     error_cats = [
         'MISSING_SSCC18_BARCODE',

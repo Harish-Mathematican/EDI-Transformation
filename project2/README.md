@@ -1,4 +1,4 @@
-# Project 2: Real-Time EDI Exception Monitoring & SQL Audit Dashboard
+# Project 2: EDI Exception Monitoring & SQL Audit Dashboard
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Harish-Mathematican/EDI-Transformation/blob/main/project2/project2_exception_monitoring.ipynb)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/)
@@ -23,7 +23,7 @@ In brewery supply chain operations, failed EDI transmissions silently block ship
 project2/
 ├── README.md                                  ← This file
 ├── requirements.txt                           ← Python dependencies
-├── generate_log_data.py                       ← Generates 25+ realistic error logs
+├── generate_log_data.py                       ← Generates 25 made-up error logs
 ├── edi_monitor.py                             ← Core monitoring & SQL audit engine
 └── project2_exception_monitoring.ipynb        ← Google Colab walkthrough notebook
 ```
@@ -44,8 +44,8 @@ project2/
 ```bash
 # From the project2 directory:
 pip install -r requirements.txt
-python generate_log_data.py    # Step 1: Seed 25 transaction log records into SQLite
-python edi_monitor.py          # Step 2: Run SQL analysis and generate outputs
+python3 generate_log_data.py    # Step 1: Seed 25 transaction log records into SQLite
+python3 edi_monitor.py          # Step 2: Run SQL analysis and generate outputs
 # Open: edi_operations_dashboard.html
 # Check: critical_open_exceptions.csv
 ```
@@ -56,9 +56,8 @@ python edi_monitor.py          # Step 2: Run SQL analysis and generate outputs
 
 [← Return to EDI Transformation Portfolio](../README.md)
 
-
 ---
 
-## 🛡️ Disclaimer
+## About this project
 
-> **Educational Disclaimer:** *This project is an independent portfolio case study built for educational and demonstration purposes. All datasets, transactions, customer names, and operational metrics are simulated to demonstrate data engineering, supply chain, and EDI analysis capabilities. This project is not affiliated with, sponsored by, or endorsed by Labatt Breweries of Canada, Anheuser-Busch InBev, LCBO, The Beer Store, Loblaws, or any other mentioned entity.*
+A personal practice project. Cedar Bay Beverages, its customers, carriers, products and every number are invented.

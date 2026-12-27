@@ -15,13 +15,13 @@ def create_project3_data():
     ]
 
     rows = [
-        ["LCBO-001", "LCBO Retail & Distribution", "123456789", "0062000000014", "AS2", "LCBO_AS2_PROD", "https://as2.lcbo.com/receive", "850,855,856,810", "edi.support@lcbo.ca"],
-        ["TBS-002", "The Beer Store Canada", "987654321", "0062000000021", "AS2", "TBS_AS2_PROD", "https://edi.thebeerstore.ca/as2", "850,856,810,852", "b2b@thebeerstore.ca"],
-        ["LOB-003", "Loblaws Companies Inc", "456789123", "0062000000038", "SFTP", "N/A", "sftp://sftp.loblaws.ca:22/edi_in", "850,810", "supplychain@loblaws.ca"],
-        ["MET-004", "Metro Ontario Inc", "INVALID_DUNS", "0062000000045", "AS2", "METRO_AS2", "https://as2.metro.ca", "850,856", "edi@metro.ca"], # Invalid DUNS
-        ["COST-005", "Costco Wholesale Canada", "789123456", "SHORT_GLN", "AS2", "COSTCO_AS2", "https://edi.costco.com", "850,855,856,810,852", "b2bops@costco.com"], # Invalid GLN
-        ["WAL-006", "Walmart Canada Corp", "321654987", "0062000000069", "AS2", "WALMART_AS2", "https://as2.walmart.ca", "850,855,856,810", "edi@walmart.ca"],
-        ["SOB-007", "Sobeys Capital Inc", "654987321", "0062000000076", "FTPS", "N/A", "ftps://ftps.sobeys.com:990", "850,810", "b2b.support@sobeys.com"],
+        ["NSHP-001", "Northshop Retail & Distribution", "123456789", "0062000000014", "AS2", "NORTHSHOP_AS2", "https://as2.northshop.example/receive", "850,855,856,810", "edi@northshop.example"],
+        ["CASK-002", "Cork & Cask Canada", "987654321", "0062000000021", "AS2", "CORKCASK_AS2", "https://edi.corkandcask.example/as2", "850,856,810,852", "b2b@corkandcask.example"],
+        ["GBSK-003", "Green Basket Inc", "456789123", "0062000000038", "SFTP", "N/A", "sftp://sftp.greenbasket.example:22/edi_in", "850,810", "supply@greenbasket.example"],
+        ["CITY-004", "City Foods Ontario Inc", "INVALID_DUNS", "0062000000045", "AS2", "CITYFOODS_AS2", "https://as2.cityfoods.example", "850,856", "edi@cityfoods.example"], # Invalid DUNS
+        ["BULK-005", "Bulk Club Canada", "789123456", "SHORT_GLN", "AS2", "BULKCLUB_AS2", "https://edi.bulkclub.example", "850,855,856,810,852", "b2b@bulkclub.example"], # Invalid GLN
+        ["VALU-006", "Value Mart Corp", "321654987", "0062000000069", "AS2", "VALUEMART_AS2", "https://as2.valuemart.example", "850,855,856,810", "edi@valuemart.example"],
+        ["FGRO-007", "Family Grocer Inc", "654987321", "0062000000076", "FTPS", "N/A", "ftps://ftps.familygrocer.example:990", "850,810", "b2b@familygrocer.example"],
     ]
 
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
