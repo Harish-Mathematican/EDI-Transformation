@@ -1,0 +1,21 @@
+customer_id,company_name,trading_partner_id,edi_capable,edi_standard,account_tier,segment,province,city,annual_volume_target_cases
+C001,Northshop,TP-NSHP-001,Y,X12,Key Account,Off-Premise,Ontario,Toronto,250000
+C002,Cork & Cask,TP-CASK-002,Y,X12,Key Account,Off-Premise,Ontario,Toronto,200000
+C003,Rive Sud Vins,TP-RIVE-003,Y,EDIFACT,Key Account,Off-Premise,Quebec,Montreal,180000
+C004,Pacific Spirits,TP-PACS-004,Y,X12,Key Account,Off-Premise,British Columbia,Victoria,120000
+C005,Atlantic Cellars,TP-ATLC-005,Y,X12,National Account,Off-Premise,Nova Scotia,Halifax,45000
+C006,Bulk Club Canada,TP-BULK-006,Y,X12,National Account,Off-Premise,Ontario,Ottawa,90000
+C007,Family Grocer Inc,TP-FGRO-007,Y,X12,National Account,Off-Premise,Ontario,Vesperrton,80000
+C008,Green Basket,TP-GBSK-008,Y,X12,National Account,Off-Premise,Ontario,Brampton,95000
+C009,City Foods Inc,TP-CITY-009,Y,EDIFACT,National Account,Off-Premise,Quebec,Montreal,70000
+C010,Value Mart,TP-VALU-010,Y,X12,National Account,Off-Premise,Ontario,Mississauga,110000
+C011,Coast Foods,TP-COAS-011,N,N/A,Regional Account,Off-Premise,British Columbia,Surrey,40000
+C012,Main Street Stores,TP-MAIN-012,N,N/A,Regional Account,On-Premise,Ontario,Toronto,15000
+C013,Starlight Cinemas,TP-STAR-013,Y,X12,Regional Account,On-Premise,Ontario,Mississauga,20000
+C014,Table Nine Restaurants,TP-TBL9-014,Y,X12,National Account,On-Premise,Ontario,Vaughan,35000
+C015,Quick Plate Group,TP-QPLT-015,Y,X12,Key Account,On-Premise,Ontario,Toronto,60000
+C016,Summit Distribution,TP-SUMM-016,N,N/A,Regional Account,Distribution,British Columbia,Burnaby,25000
+C017,Crown Markets,TP-CRWN-017,Y,X12,National Account,Off-Premise,Ontario,Vesperrton,55000
+C018,Prairie Co-op,TP-PRAI-018,N,N/A,Regional Account,Off-Premise,Saskatchewan,Saskatoon,30000
+C019,Northern Trading,TP-NORT-019,Y,X12,Regional Account,Off-Premise,Manitoba,Winnipeg,20000
+C020,Campus Dining,TP-CAMP-020,Y,X12,National Account,On-Premise,Ontario,Toronto,45000

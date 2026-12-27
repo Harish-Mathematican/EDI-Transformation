@@ -8,9 +8,9 @@
 
 ## 🎯 Business Problem
 
-In brewery supply chain operations (e.g., Labatt Breweries of Canada), incoming customer **Purchase Orders (EDI 850)** from major buyers like **LCBO, The Beer Store, Loblaws, and Costco** must precisely match the outgoing **Advance Shipping Notices (EDI 856)** and internal **SAP SD/MM staging table records**.
+In brewery supply chain operations, incoming customer **Purchase Orders (EDI 850)** from major buyers like **Northshop, Cork & Cask, Green Basket, and Bulk Club** must precisely match the outgoing **Advance Shipping Notices (EDI 856)** and internal **SAP SD/MM staging table records**.
 
-Any discrepancy — a short-shipped case of Budweiser, a wrong GTIN barcode, or a unit price mismatch — results in:
+Any discrepancy — a short-shipped case of Bay Lager, a wrong GTIN barcode, or a unit price mismatch — results in:
 - 🚫 Shipment delays and delivery rejections at buyer warehouses
 - 💸 Expensive retailer vendor chargebacks
 - ❌ Failed UAT sign-offs during ERP integration testing
@@ -58,8 +58,8 @@ project1/
 ```bash
 # From the project1 directory:
 pip install -r requirements.txt
-python generate_sample_data.py   # Step 1: Create sample EDI files and SQLite DB
-python edi_validator.py          # Step 2: Parse, reconcile, and generate HTML report
+python3 generate_sample_data.py   # Step 1: Create sample EDI files and SQLite DB
+python3 edi_validator.py          # Step 2: Parse, reconcile, and generate HTML report
 # Then open: reconciliation_report.html
 ```
 
@@ -69,9 +69,8 @@ python edi_validator.py          # Step 2: Parse, reconcile, and generate HTML r
 
 [← Return to EDI Transformation Portfolio](../README.md)
 
-
 ---
 
-## 🛡️ Disclaimer
+## About this project
 
-> **Educational Disclaimer:** *This project is an independent portfolio case study built for educational and demonstration purposes. All datasets, transactions, customer names, and operational metrics are simulated to demonstrate data engineering, supply chain, and EDI analysis capabilities. This project is not affiliated with, sponsored by, or endorsed by Labatt Breweries of Canada, Anheuser-Busch InBev, LCBO, The Beer Store, Loblaws, or any other mentioned entity.*
+A personal practice project. Cedar Bay Beverages, its customers, carriers, products and every number are invented.

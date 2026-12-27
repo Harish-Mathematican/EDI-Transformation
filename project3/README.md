@@ -8,7 +8,7 @@
 
 ## 🎯 Business Problem
 
-During an **EDI gateway or ERP migration project** (e.g., moving Labatt Breweries from a legacy EDI translator to a modern cloud B2B integration platform), all existing trading partner accounts must be migrated to the new system.
+During an **EDI gateway or ERP migration project** (e.g., moving Cedar Bay Beverages from a legacy EDI translator to a modern cloud B2B integration platform), all existing trading partner accounts must be migrated to the new system.
 
 ---
 
@@ -42,8 +42,8 @@ project3/
 ```bash
 # From the project3 directory:
 pip install -r requirements.txt
-python generate_legacy_data.py      # Step 1: Create raw legacy CSV with intentional flaws
-python partner_migration_etl.py     # Step 2: Run ETL pipeline
+python3 generate_legacy_data.py      # Step 1: Create raw legacy CSV with intentional flaws
+python3 partner_migration_etl.py     # Step 2: Run ETL pipeline
 # Open:  partner_migration_report.html  (success report)
 # Check: migration_quarantine.json      (defective records)
 ```
@@ -54,9 +54,8 @@ python partner_migration_etl.py     # Step 2: Run ETL pipeline
 
 [← Return to EDI Transformation Portfolio](../README.md)
 
-
 ---
 
-## 🛡️ Disclaimer
+## About this project
 
-> **Educational Disclaimer:** *This project is an independent portfolio case study built for educational and demonstration purposes. All datasets, transactions, customer names, and operational metrics are simulated to demonstrate data engineering, supply chain, and EDI analysis capabilities. This project is not affiliated with, sponsored by, or endorsed by Labatt Breweries of Canada, Anheuser-Busch InBev, LCBO, The Beer Store, Loblaws, or any other mentioned entity.*
+A personal practice project. Cedar Bay Beverages, its customers, carriers, products and every number are invented.

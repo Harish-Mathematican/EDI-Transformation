@@ -118,7 +118,7 @@ class EDIMonitoringEngine:
         <!DOCTYPE html>
         <html>
         <head>
-            <title>Labatt EDI Operations & Exception Monitoring Dashboard</title>
+            <title>Cedar Bay EDI Operations & Exception Monitoring Dashboard</title>
             <style>
                 body {{ font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f6f9; color: #333; margin: 0; padding: 30px; }}
                 .header {{ background: #1a2a3a; color: white; padding: 25px; border-radius: 8px; }}
@@ -134,7 +134,7 @@ class EDIMonitoringEngine:
         </head>
         <body>
             <div class="header">
-                <h1 style="margin:0;">Labatt Brewing — EDI Exception Monitoring Dashboard</h1>
+                <h1 style="margin:0;">Cedar Bay Beverages — EDI Exception Monitoring Dashboard</h1>
                 <p style="margin:5px 0 0 0; opacity:0.8;">Real-Time Operational Audit & SLA Breach Alert System</p>
             </div>
 

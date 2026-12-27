@@ -144,7 +144,7 @@ class PartnerMigrationETL:
         <!DOCTYPE html>
         <html>
         <head>
-            <title>Labatt B2B Partner Migration Readiness Report</title>
+            <title>Cedar Bay B2B Partner Migration Readiness Report</title>
             <style>
                 body {{ font-family: 'Segoe UI', Arial, sans-serif; background-color: #f8f9fa; color: #333; margin: 0; padding: 30px; }}
                 .header {{ background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%); color: white; padding: 25px; border-radius: 8px; }}
@@ -159,7 +159,7 @@ class PartnerMigrationETL:
         </head>
         <body>
             <div class="header">
-                <h1 style="margin:0;">Labatt Breweries — B2B Gateway Partner Migration Audit</h1>
+                <h1 style="margin:0;">Cedar Bay Beverages — B2B Gateway Partner Migration Audit</h1>
                 <p style="margin:5px 0 0 0; opacity:0.9;">ETL Pipeline & Schema Normalization Summary</p>
             </div>
             <div class="card">

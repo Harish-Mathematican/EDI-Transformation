@@ -8,16 +8,16 @@ def create_project1_data():
 
     # 1. Generate sample EDI 850 (Purchase Order)
     edi_850_content = (
-        "ISA*00*          *00*          *ZZ*LCBO_BUYER     *ZZ*LABATT_BREW    *260809*1145*U*00401*000000001*0*P*>~\n"
-        "GS*PO*LCBO_BUYER*LABATT_BREW*20260809*1145*1*X*004010~\n"
+        "ISA*00*          *00*          *ZZ*NORTHSHOP_BUYER*ZZ*CEDARBAY_BEV   *260809*1145*U*00401*000000001*0*P*>~\n"
+        "GS*PO*NORTHSHOP_BUYER*CEDARBAY_BEV*20260809*1145*1*X*004010~\n"
         "ST*850*0001~\n"
         "BEG*00*SA*PO-2026-9901**20260809~\n"
-        "REF*IA*LABATT-CUST-8842~\n"
+        "REF*IA*CEDARBAY-CUST-8842~\n"
         "DTM*002*20260815~\n"
-        "N1*ST*LCBO London Distribution Hub*92*DEPOT-501~\n"
-        "PO1*1*120*CA*45.50*PE*UI*006200001234*VN*LAB-BUD-500ML~\n"
-        "PO1*2*80*CA*52.00*PE*UI*006200005678*VN*LAB-STELLA-330ML~\n"
-        "PO1*3*50*CA*42.00*PE*UI*006200009999*VN*LAB-50-ALE-473ML~\n"
+        "N1*ST*Northshop London Distribution Hub*92*DEPOT-501~\n"
+        "PO1*1*120*CA*45.50*PE*UI*006200001234*VN*CB-LAGER-500ML~\n"
+        "PO1*2*80*CA*52.00*PE*UI*006200005678*VN*CB-PILSNER-330ML~\n"
+        "PO1*3*50*CA*42.00*PE*UI*006200009999*VN*CB-GOLD-ALE-473ML~\n"
         "CTT*3*250~\n"
         "SE*11*0001~\n"
         "GE*1*1~\n"
@@ -28,24 +28,24 @@ def create_project1_data():
 
     # 2. Generate sample EDI 856 (Advance Shipping Notice - ASN)
     edi_856_content = (
-        "ISA*00*          *00*          *ZZ*LABATT_BREW    *ZZ*LCBO_BUYER     *260809*1400*U*00401*000000002*0*P*>~\n"
-        "GS*SH*LABATT_BREW*LCBO_BUYER*20260809*1400*2*X*004010~\n"
+        "ISA*00*          *00*          *ZZ*CEDARBAY_BEV   *ZZ*NORTHSHOP_BUYER*260809*1400*U*00401*000000002*0*P*>~\n"
+        "GS*SH*CEDARBAY_BEV*NORTHSHOP_BUYER*20260809*1400*2*X*004010~\n"
         "ST*856*0001~\n"
         "BSN*00*ASN-2026-8812*20260809*1400*0001~\n"
         "DTM*011*20260810~\n"
         "HL*1**S~\n"
-        "TD5**2*FHTP*M*LABATT FLEET LOGISTICS~\n"
+        "TD5**2*FHTP*M*CEDAR BAY FLEET~\n"
         "REF*CN*BOL-992812~\n"
         "HL*2*1*O~\n"
         "PRF*PO-2026-9901~\n"
         "HL*3*2*I~\n"
-        "LIN*1*UI*006200001234*VN*LAB-BUD-500ML~\n"
+        "LIN*1*UI*006200001234*VN*CB-LAGER-500ML~\n"
         "SN1**120*CA~\n"
         "HL*4*2*I~\n"
-        "LIN*2*UI*006200005678*VN*LAB-STELLA-330ML~\n"
+        "LIN*2*UI*006200005678*VN*CB-PILSNER-330ML~\n"
         "SN1**75*CA~\n"  # Mismatch: Order was 80, ASN is 75
         "HL*5*2*I~\n"
-        "LIN*3*UI*006200009999*VN*LAB-50-ALE-473ML~\n"
+        "LIN*3*UI*006200009999*VN*CB-GOLD-ALE-473ML~\n"
         "SN1**50*CA~\n"
         "SE*18*0001~\n"
         "GE*1*2~\n"
@@ -110,20 +110,20 @@ def create_project1_data():
     """)
 
     # Populate SAP staging data
-    cursor.execute("INSERT INTO sap_purchase_orders VALUES ('PO-2026-9901', 'LABATT-CUST-8842', 'LCBO London Depot', '2026-08-09', 'DEPOT-501', 250, 'PROCESSING')")
+    cursor.execute("INSERT INTO sap_purchase_orders VALUES ('PO-2026-9901', 'CEDARBAY-CUST-8842', 'Northshop London Depot', '2026-08-09', 'DEPOT-501', 250, 'PROCESSING')")
     
     cursor.executemany("INSERT INTO sap_po_items (po_number, line_number, upc_gtin, material_sku, ordered_qty, unit_price) VALUES (?, ?, ?, ?, ?, ?)", [
-        ('PO-2026-9901', 1, '006200001234', 'LAB-BUD-500ML', 120, 45.50),
-        ('PO-2026-9901', 2, '006200005678', 'LAB-STELLA-330ML', 80, 52.00),
-        ('PO-2026-9901', 3, '006200009999', 'LAB-50-ALE-473ML', 50, 42.00),
+        ('PO-2026-9901', 1, '006200001234', 'CB-LAGER-500ML', 120, 45.50),
+        ('PO-2026-9901', 2, '006200005678', 'CB-PILSNER-330ML', 80, 52.00),
+        ('PO-2026-9901', 3, '006200009999', 'CB-GOLD-ALE-473ML', 50, 42.00),
     ])
 
-    cursor.execute("INSERT INTO sap_shipments VALUES ('ASN-2026-8812', 'PO-2026-9901', '2026-08-10', 'LABATT FLEET LOGISTICS', 'BOL-992812', 'DISPATCHED')")
+    cursor.execute("INSERT INTO sap_shipments VALUES ('ASN-2026-8812', 'PO-2026-9901', '2026-08-10', 'CEDAR BAY FLEET', 'BOL-992812', 'DISPATCHED')")
 
     cursor.executemany("INSERT INTO sap_shipment_items (asn_number, upc_gtin, material_sku, shipped_qty) VALUES (?, ?, ?, ?)", [
-        ('ASN-2026-8812', '006200001234', 'LAB-BUD-500ML', 120),
-        ('ASN-2026-8812', '006200005678', 'LAB-STELLA-330ML', 75),  # 75 shipped vs 80 ordered
-        ('ASN-2026-8812', '006200009999', 'LAB-50-ALE-473ML', 50),
+        ('ASN-2026-8812', '006200001234', 'CB-LAGER-500ML', 120),
+        ('ASN-2026-8812', '006200005678', 'CB-PILSNER-330ML', 75),  # 75 shipped vs 80 ordered
+        ('ASN-2026-8812', '006200009999', 'CB-GOLD-ALE-473ML', 50),
     ])
 
     conn.commit()
